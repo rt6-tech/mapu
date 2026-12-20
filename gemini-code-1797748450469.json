@@ -1,0 +1,156 @@
+{
+  "type": "FeatureCollection",
+  "name": "Alappuzha_Rourkela_Split_Corridor",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Common Stem: Alappuzha to Rourkela",
+        "branch": "Stem",
+        "distance_km": 2196,
+        "stroke": "#2563eb",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.3223, 9.4847],
+          [76.2901, 9.9699],
+          [76.2084, 10.5150],
+          [76.6380, 10.8055],
+          [76.9668, 10.9974],
+          [77.7267, 11.3282],
+          [78.1118, 11.6626],
+          [78.5673, 12.5670],
+          [79.1378, 12.9719],
+          [80.2750, 13.0827],
+          [79.8511, 14.1492],
+          [79.9865, 14.4517],
+          [80.0499, 15.5057],
+          [80.6480, 16.5186],
+          [81.7787, 16.9844],
+          [83.2893, 17.7224],
+          [83.4114, 18.1124],
+          [83.4167, 19.1667],
+          [83.1492, 20.2961],
+          [83.9712, 21.4669],
+          [84.0062, 21.8554],
+          [84.8662, 22.2266]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake A: Rourkela to New Delhi (via Dhanbad)",
+        "branch": "Arm A (North-West)",
+        "distance_km": 1519,
+        "cumulative_km": 3715,
+        "stroke": "#ea580c",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [84.8662, 22.2266],
+          [85.2916, 23.2974],
+          [85.3206, 23.3511],
+          [85.8548, 23.3772],
+          [86.1449, 23.6693],
+          [86.4295, 23.7913],
+          [86.1506, 23.8739],
+          [85.5955, 24.4673],
+          [85.0002, 24.8035],
+          [84.1815, 24.9096],
+          [83.1200, 25.2762],
+          [81.8286, 25.4461],
+          [80.3512, 26.4539],
+          [78.2314, 27.2111],
+          [77.4538, 28.6500],
+          [77.2195, 28.6429]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake B: Rourkela to Guwahati (via TATA & Kharagpur)",
+        "branch": "Arm B (North-East)",
+        "distance_km": 1385,
+        "cumulative_km": 3581,
+        "stroke": "#16a34a",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [84.8662, 22.2266],
+          [85.6295, 22.6776],
+          [86.1976, 22.7689],
+          [87.3228, 22.3396],
+          [88.2483, 22.5833],
+          [88.2933, 22.6815],
+          [88.3792, 22.9221],
+          [87.9261, 24.8027],
+          [88.1411, 25.0108],
+          [87.9430, 26.1011],
+          [88.4426, 26.6833],
+          [89.4467, 26.3216],
+          [89.5290, 26.4892],
+          [90.5484, 26.4831],
+          [91.6139, 26.4342],
+          [91.7039, 26.1665],
+          [91.7501, 26.1824]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Alappuzha (ALLP)", "role": "Origin", "marker-color": "#2563eb" },
+      "geometry": { "type": "Point", "coordinates": [76.3223, 9.4847] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "MGR Chennai Central (MAS)", "role": "Loco Reversal #1", "marker-color": "#2563eb" },
+      "geometry": { "type": "Point", "coordinates": [80.2750, 13.0827] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Visakhapatnam (VSKP)", "role": "Loco Reversal #2", "marker-color": "#2563eb" },
+      "geometry": { "type": "Point", "coordinates": [83.2893, 17.7224] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Rourkela Jn (ROU)", "role": "Bifurcation / Split Point", "marker-color": "#000000", "marker-size": "large" },
+      "geometry": { "type": "Point", "coordinates": [84.8662, 22.2266] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Dhanbad Jn (DHN)", "role": "Major Hub (Rake A)", "marker-color": "#ea580c" },
+      "geometry": { "type": "Point", "coordinates": [86.4295, 23.7913] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "New Delhi (NDLS)", "role": "Terminus A", "marker-color": "#ea580c" },
+      "geometry": { "type": "Point", "coordinates": [77.2195, 28.6429] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tatanagar Jn (TATA)", "role": "Major Hub (Rake B)", "marker-color": "#16a34a" },
+      "geometry": { "type": "Point", "coordinates": [86.1976, 22.7689] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Kharagpur Jn (KGP)", "role": "Major Hub (Rake B)", "marker-color": "#16a34a" },
+      "geometry": { "type": "Point", "coordinates": [87.3228, 22.3396] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Guwahati (GHY)", "role": "Terminus B", "marker-color": "#16a34a" },
+      "geometry": { "type": "Point", "coordinates": [91.7501, 26.1824] }
+    }
+  ]
+}
