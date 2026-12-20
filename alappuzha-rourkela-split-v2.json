@@ -1,0 +1,3010 @@
+{
+  "type": "FeatureCollection",
+  "name": "Pan_India_Diamond_Loop_Corridor",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Common Stem: Alappuzha to Thrissur",
+        "branch": "Stem",
+        "distance_km": 131,
+        "stroke": "#0f172a",
+        "stroke-width": 5,
+        "stroke-opacity": 0.95
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            76.3223,
+            9.4847
+          ],
+          [
+            76.3065,
+            9.601
+          ],
+          [
+            76.3323,
+            9.687
+          ],
+          [
+            76.3106,
+            9.7664
+          ],
+          [
+            76.2901,
+            9.9699
+          ],
+          [
+            76.3578,
+            10.1076
+          ],
+          [
+            76.2084,
+            10.515
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake W (West Coast): Thrissur to New Delhi (via Konkan, Goa, Gujarat, Rajasthan)",
+        "branch": "West Coast Arm",
+        "distance_km": 2745,
+        "cumulative_km": 2876,
+        "stroke": "#9333ea",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            76.2084,
+            10.515
+          ],
+          [
+            76.2712,
+            10.7615
+          ],
+          [
+            75.9221,
+            10.9167
+          ],
+          [
+            75.7804,
+            11.2476
+          ],
+          [
+            75.3704,
+            11.8745
+          ],
+          [
+            74.9852,
+            12.5008
+          ],
+          [
+            74.8832,
+            12.8698
+          ],
+          [
+            74.7421,
+            13.3409
+          ],
+          [
+            74.124,
+            14.8185
+          ],
+          [
+            73.9686,
+            15.269
+          ],
+          [
+            73.3292,
+            16.9902
+          ],
+          [
+            73.12,
+            18.4368
+          ],
+          [
+            73.1175,
+            18.9894
+          ],
+          [
+            72.8311,
+            19.3834
+          ],
+          [
+            72.8407,
+            21.2049
+          ],
+          [
+            73.1812,
+            22.3106
+          ],
+          [
+            75.0367,
+            23.3315
+          ],
+          [
+            75.8648,
+            25.2233
+          ],
+          [
+            77.2533,
+            28.5878
+          ],
+          [
+            77.2195,
+            28.6429
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake E (East Coast): Thrissur to Rourkela",
+        "branch": "East Coast Arm",
+        "distance_km": 2065,
+        "cumulative_km": 2196,
+        "stroke": "#2563eb",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            76.2084,
+            10.515
+          ],
+          [
+            76.2465,
+            10.6632
+          ],
+          [
+            76.3775,
+            10.7712
+          ],
+          [
+            76.638,
+            10.8055
+          ],
+          [
+            76.9668,
+            10.9974
+          ],
+          [
+            77.3411,
+            11.1085
+          ],
+          [
+            77.7267,
+            11.3282
+          ],
+          [
+            78.1118,
+            11.6626
+          ],
+          [
+            78.2486,
+            11.9834
+          ],
+          [
+            78.4864,
+            12.2966
+          ],
+          [
+            78.5733,
+            12.495
+          ],
+          [
+            78.5673,
+            12.567
+          ],
+          [
+            78.6169,
+            12.6819
+          ],
+          [
+            78.8732,
+            12.9442
+          ],
+          [
+            79.1378,
+            12.9719
+          ],
+          [
+            79.3134,
+            12.9634
+          ],
+          [
+            79.6708,
+            13.0817
+          ],
+          [
+            79.9083,
+            13.1228
+          ],
+          [
+            80.2414,
+            13.1075
+          ],
+          [
+            80.275,
+            13.0827
+          ],
+          [
+            80.0229,
+            13.7024
+          ],
+          [
+            79.8975,
+            13.908
+          ],
+          [
+            79.8511,
+            14.1492
+          ],
+          [
+            79.9865,
+            14.4517
+          ],
+          [
+            79.9942,
+            14.9132
+          ],
+          [
+            80.0246,
+            15.2494
+          ],
+          [
+            80.0499,
+            15.5057
+          ],
+          [
+            80.2335,
+            15.6967
+          ],
+          [
+            80.3522,
+            15.8239
+          ],
+          [
+            80.467,
+            15.9042
+          ],
+          [
+            80.5624,
+            16.0682
+          ],
+          [
+            80.648,
+            16.243
+          ],
+          [
+            80.6199,
+            16.5186
+          ],
+          [
+            81.0952,
+            16.7107
+          ],
+          [
+            81.525,
+            16.8147
+          ],
+          [
+            81.671,
+            16.9062
+          ],
+          [
+            81.7712,
+            16.9942
+          ],
+          [
+            81.7787,
+            16.9844
+          ],
+          [
+            81.9261,
+            16.9424
+          ],
+          [
+            81.9614,
+            16.9351
+          ],
+          [
+            82.1648,
+            17.0531
+          ],
+          [
+            82.2536,
+            17.1166
+          ],
+          [
+            82.4008,
+            17.2747
+          ],
+          [
+            82.5484,
+            17.3578
+          ],
+          [
+            82.7126,
+            17.466
+          ],
+          [
+            82.8529,
+            17.5529
+          ],
+          [
+            83.0039,
+            17.6868
+          ],
+          [
+            83.1494,
+            17.7011
+          ],
+          [
+            83.2893,
+            17.7224
+          ],
+          [
+            83.2494,
+            17.7753
+          ],
+          [
+            83.1869,
+            17.8825
+          ],
+          [
+            83.4114,
+            18.1124
+          ],
+          [
+            83.3578,
+            18.5736
+          ],
+          [
+            83.4281,
+            18.781
+          ],
+          [
+            83.4357,
+            18.7848
+          ],
+          [
+            83.4167,
+            19.1667
+          ],
+          [
+            83.4331,
+            19.3422
+          ],
+          [
+            83.4954,
+            19.6346
+          ],
+          [
+            83.4706,
+            19.8322
+          ],
+          [
+            83.3688,
+            19.9854
+          ],
+          [
+            83.2266,
+            20.1947
+          ],
+          [
+            83.1492,
+            20.2961
+          ],
+          [
+            83.4856,
+            20.7011
+          ],
+          [
+            83.5882,
+            21.1869
+          ],
+          [
+            83.6272,
+            21.334
+          ],
+          [
+            83.7845,
+            21.3854
+          ],
+          [
+            83.9712,
+            21.4669
+          ],
+          [
+            84.0419,
+            21.6377
+          ],
+          [
+            84.0062,
+            21.8554
+          ],
+          [
+            84.2896,
+            22.0543
+          ],
+          [
+            84.5819,
+            22.1194
+          ],
+          [
+            84.8662,
+            22.2266
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake E1 (North-West): Rourkela to New Delhi (via Dhanbad)",
+        "branch": "Arm E1 (North-West)",
+        "distance_km": 1519,
+        "cumulative_km": 3715,
+        "stroke": "#ea580c",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            84.8662,
+            22.2266
+          ],
+          [
+            85.2916,
+            23.2974
+          ],
+          [
+            85.3206,
+            23.3511
+          ],
+          [
+            85.8548,
+            23.3772
+          ],
+          [
+            86.1449,
+            23.6693
+          ],
+          [
+            86.4295,
+            23.7913
+          ],
+          [
+            86.1506,
+            23.8739
+          ],
+          [
+            86.0315,
+            23.9896
+          ],
+          [
+            85.854,
+            24.167
+          ],
+          [
+            85.5955,
+            24.4673
+          ],
+          [
+            85.0002,
+            24.8035
+          ],
+          [
+            84.4264,
+            24.7568
+          ],
+          [
+            84.1815,
+            24.9096
+          ],
+          [
+            84.0176,
+            24.9489
+          ],
+          [
+            83.6213,
+            25.1585
+          ],
+          [
+            83.12,
+            25.2762
+          ],
+          [
+            81.8286,
+            25.4461
+          ],
+          [
+            80.3512,
+            26.4539
+          ],
+          [
+            78.2314,
+            27.2111
+          ],
+          [
+            78.075,
+            27.8931
+          ],
+          [
+            77.4538,
+            28.65
+          ],
+          [
+            77.2195,
+            28.6429
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rake E2 (North-East): Rourkela to Guwahati (via TATA & Kharagpur)",
+        "branch": "Arm E2 (North-East)",
+        "distance_km": 1385,
+        "cumulative_km": 3581,
+        "stroke": "#16a34a",
+        "stroke-width": 4,
+        "stroke-opacity": 0.9
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            84.8662,
+            22.2266
+          ],
+          [
+            85.1972,
+            22.3712
+          ],
+          [
+            85.3782,
+            22.5117
+          ],
+          [
+            85.6295,
+            22.6776
+          ],
+          [
+            85.9462,
+            22.7852
+          ],
+          [
+            86.1976,
+            22.7689
+          ],
+          [
+            86.4774,
+            22.5835
+          ],
+          [
+            86.7166,
+            22.4783
+          ],
+          [
+            86.9936,
+            22.455
+          ],
+          [
+            87.3228,
+            22.3396
+          ],
+          [
+            88.2817,
+            22.5818
+          ],
+          [
+            88.2933,
+            22.6815
+          ],
+          [
+            88.3792,
+            22.9221
+          ],
+          [
+            88.3596,
+            23.4042
+          ],
+          [
+            88.1286,
+            23.643
+          ],
+          [
+            88.2602,
+            24.2435
+          ],
+          [
+            88.0672,
+            24.4622
+          ],
+          [
+            87.9261,
+            24.8027
+          ],
+          [
+            88.1411,
+            25.0108
+          ],
+          [
+            87.943,
+            26.1011
+          ],
+          [
+            88.4426,
+            26.6833
+          ],
+          [
+            89.4467,
+            26.3216
+          ],
+          [
+            89.529,
+            26.4892
+          ],
+          [
+            90.2683,
+            26.4014
+          ],
+          [
+            90.5484,
+            26.4831
+          ],
+          [
+            90.9675,
+            26.4981
+          ],
+          [
+            91.6139,
+            26.4342
+          ],
+          [
+            91.7039,
+            26.1665
+          ],
+          [
+            91.7501,
+            26.1824
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Alappuzha (ALLP)",
+        "role": "Origin",
+        "marker-color": "#0f172a",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3223,
+          9.4847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mararikulam (MAKM)",
+        "role": "Intermediate Halt (Stem)",
+        "marker-color": "#0f172a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3065,
+          9.601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cherthala (SRTL)",
+        "role": "Intermediate Halt (Stem)",
+        "marker-color": "#0f172a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3323,
+          9.687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Turavur (TUVR)",
+        "role": "Intermediate Halt (Stem)",
+        "marker-color": "#0f172a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3106,
+          9.7664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ernakulam Jn (ERS)",
+        "role": "Major Junction (Stem)",
+        "marker-color": "#0f172a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2901,
+          9.9699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aluva (AWY)",
+        "role": "Intermediate Halt (Stem)",
+        "marker-color": "#0f172a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3578,
+          10.1076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thrissur (TCR)",
+        "role": "Split Point #1 (West Coast vs. East Coast)",
+        "marker-color": "#000000",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2084,
+          10.515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shoranur Jn (SRR)",
+        "role": "Major Junction (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2712,
+          10.7615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tirur (TIR)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.9221,
+          10.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kozhikode (CLT)",
+        "role": "Major Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7804,
+          11.2476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kannur (CAN)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.3704,
+          11.8745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kasaragod (KGQ)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.9852,
+          12.5008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mangaluru Jn (MAJN)",
+        "role": "Major Junction (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8832,
+          12.8698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Udupi (UD)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.7421,
+          13.3409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Karwar (KAWR)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.124,
+          14.8185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Madgaon Jn (MAO)",
+        "role": "Major Hub - Goa (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9686,
+          15.269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ratnagiri (RN)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3292,
+          16.9902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Roha (ROHA)",
+        "role": "Intermediate Halt (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.12,
+          18.4368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Panvel (PNVL)",
+        "role": "Major Junction (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1175,
+          18.9894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vasai Road (BSR)",
+        "role": "Major Bypass Hub (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8311,
+          19.3834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Surat (ST)",
+        "role": "Major Halt - Gujarat (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8407,
+          21.2049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vadodara Jn (BRC)",
+        "role": "Major Junction - Gujarat (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1812,
+          22.3106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ratlam Jn (RTM)",
+        "role": "Major Junction - MP (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0367,
+          23.3315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kota Jn (KOTA)",
+        "role": "Major Hub - Rajasthan (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8648,
+          25.2233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hazrat Nizamuddin (NZM)",
+        "role": "Gateway to Delhi (Rake W)",
+        "marker-color": "#9333ea",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2533,
+          28.5878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Delhi (NDLS)",
+        "role": "Terminus (Diamond Reunion: Rake W & E1)",
+        "marker-color": "#dc2626",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2195,
+          28.6429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wadakancheri (WKI)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2465,
+          10.6632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ottappalam (OTP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3775,
+          10.7712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Palakkad Jn (PGT)",
+        "role": "Gateway to Tamil Nadu (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.638,
+          10.8055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Coimbatore Jn (CBE)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9668,
+          10.9974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tiruppur (TUP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.3411,
+          11.1085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Erode Jn (ED)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7267,
+          11.3282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Salem Jn (SA)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1118,
+          11.6626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bommidi (BQI)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2486,
+          11.9834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samalpatti (SLY)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4864,
+          12.2966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tirupattur (TPT)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5733,
+          12.495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jolarpettai Jn (JTJ)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.5673,
+          12.567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vaniyambadi (VN)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6169,
+          12.6819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gudiyattam (GYM)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8732,
+          12.9442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Katpadi Jn (KPD)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1378,
+          12.9719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mukundarayapuram (MCN)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.3134,
+          12.9634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Arakkonam Jn (AJJ)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.6708,
+          13.0817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tiruvallur (TRL)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9083,
+          13.1228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Perambur (PER)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2414,
+          13.1075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "MGR Chennai Central (MAS)",
+        "role": "Loco Reversal #1 (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.275,
+          13.0827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sullurupeta (SPE)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0229,
+          13.7024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nayudupeta (NYP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8975,
+          13.908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gudur Jn (GDR)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8511,
+          14.1492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nellore (NLR)",
+        "role": "Major Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9865,
+          14.4517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kavali (KVZ)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9942,
+          14.9132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Singarayakonda (SKM)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0246,
+          15.2494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ongole (OGL)",
+        "role": "Major Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0499,
+          15.5057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chinna Ganjam (CJM)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2335,
+          15.6967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chirala (CLX)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3522,
+          15.8239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bapatla (BPP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.467,
+          15.9042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nidubrolu (NDO)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.5624,
+          16.0682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tenali Jn (TEL)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.648,
+          16.243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vijayawada Jn (BZA)",
+        "role": "Major Crew Change & Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.6199,
+          16.5186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eluru (EE)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.0952,
+          16.7107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tadepalligudem (TDD)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.525,
+          16.8147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nidadavolu Jn (NDD)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.671,
+          16.9062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Godavari (GVN)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7712,
+          16.9942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajahmundry (RJY)",
+        "role": "Major Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.7787,
+          16.9844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dwarapudi (DWP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.9261,
+          16.9424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anaparti (APT)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.9614,
+          16.9351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Samalkot Jn (SLO)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.1648,
+          17.0531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pithapuram (PAP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.2536,
+          17.1166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Annavaram (ANV)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4008,
+          17.2747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tuni (TUNI)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5484,
+          17.3578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narsipatnam Road (NRP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.7126,
+          17.466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Elamanchili (YLM)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8529,
+          17.5529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anakapalle (AKP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.0039,
+          17.6868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duvvada (DVD)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1494,
+          17.7011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Visakhapatnam (VSKP)",
+        "role": "Loco Reversal #2 (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2893,
+          17.7224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Simhachalam (SCM)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2494,
+          17.7753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kottavalasa (KTV)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1869,
+          17.8825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vizianagaram Jn (VZM)",
+        "role": "Major Junction - Inland Branch (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4114,
+          18.1124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bobbili Jn (VBL)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3578,
+          18.5736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parvatipuram (PVP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4281,
+          18.781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parvatipuram Town (PVPT)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4357,
+          18.7848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rayagada (RGDA)",
+        "role": "Major Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4167,
+          19.1667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Therubali (THV)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4331,
+          19.3422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Muniguda (MNGD)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4954,
+          19.6346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ambodala (AMB)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4706,
+          19.8322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Norla Road (NRLR)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3688,
+          19.9854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kesinga (KSNG)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2266,
+          20.1947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Titlagarh (TIG)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1492,
+          20.2961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balangir (BLGR)",
+        "role": "Major Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4856,
+          20.7011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barpali (BRPL)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.5882,
+          21.1869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bargarh Road (BRGA)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.6272,
+          21.334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Attabira (ATS)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.7845,
+          21.3854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sambalpur Jn (SBP)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9712,
+          21.4669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rengali (RGL)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0419,
+          21.6377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jharsuguda Jn (JSG)",
+        "role": "Major Junction (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0062,
+          21.8554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bamra (BMB)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2896,
+          22.0543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rajgangpur (GP)",
+        "role": "Intermediate Halt (Rake E)",
+        "marker-color": "#2563eb",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.5819,
+          22.1194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rourkela Jn (ROU)",
+        "role": "Split Point #2 (Delhi vs. Assam)",
+        "marker-color": "#000000",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8662,
+          22.2266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hatia (HTE)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.2916,
+          23.2974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ranchi Jn (RNC)",
+        "role": "Major Junction (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3206,
+          23.3511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Muri Jn (MURI)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8548,
+          23.3772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bokaro Steel City (BKSC)",
+        "role": "Major Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1449,
+          23.6693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dhanbad Jn (DHN)",
+        "role": "Major Hub (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4295,
+          23.7913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NSC Bose J Gomoh (GMO)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1506,
+          23.8739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parasnath (PNME)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0315,
+          23.9896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hazaribagh Road (HZD)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.854,
+          24.167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Koderma Jn (KQR)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5955,
+          24.4673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gaya Jn (GAYA)",
+        "role": "Major Junction (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.0002,
+          24.8035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Anugraha Narayan Road (AUBR)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.4264,
+          24.7568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dehri-on-Sone (DOS)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1815,
+          24.9096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sasaram Jn (SSM)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0176,
+          24.9489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bhabua Road (BBU)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.6213,
+          25.1585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pt. Deen Dayal Upadhyaya Jn (DDU)",
+        "role": "Major Crew Change & Hub (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.12,
+          25.2762
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prayagraj Jn (PRYJ)",
+        "role": "Major Junction (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8286,
+          25.4461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kanpur Central (CNB)",
+        "role": "Major Junction (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3512,
+          26.4539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tundla Jn (TDL)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.2314,
+          27.2111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Aligarh Jn (ALJN)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.075,
+          27.8931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghaziabad Jn (GZB)",
+        "role": "Intermediate Halt (Rake E1)",
+        "marker-color": "#ea580c",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4538,
+          28.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Manoharpur (MOU)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1972,
+          22.3712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Goilkera (GOL)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3782,
+          22.5117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chakradharpur (CKP)",
+        "role": "Major Division HQ (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6295,
+          22.6776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sini Jn (SINI)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9462,
+          22.7852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tatanagar Jn (TATA)",
+        "role": "Major Hub (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1976,
+          22.7689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghatsila (GTS)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4774,
+          22.5835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chakulia (CKU)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.7166,
+          22.4783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jhargram (JGM)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9936,
+          22.455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kharagpur Jn (KGP)",
+        "role": "Major Hub (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.3228,
+          22.3396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Santragachi Jn (SRC)",
+        "role": "Bypass Hub (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2817,
+          22.5818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dankuni Jn (DKAE)",
+        "role": "Bypass Chord (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2933,
+          22.6815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandel Jn (BDC)",
+        "role": "Major Junction (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3792,
+          22.9221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nabadwip Dham (NDAE)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3596,
+          23.4042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Katwa Jn (KWAE)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1286,
+          23.643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Azimganj Jn (AZ)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2602,
+          24.2435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jangipur Road (JRLE)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.0672,
+          24.4622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Farakka Jn (NFK)",
+        "role": "Farakka Barrage Crossing (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.9261,
+          24.8027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Malda Town (MLDT)",
+        "role": "Major Crew Change & Hub (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1411,
+          25.0108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kishanganj (KNE)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.943,
+          26.1011
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Jalpaiguri (NJP)",
+        "role": "Gateway to North-East (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.4426,
+          26.6833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Cooch Behar (NCB)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.4467,
+          26.3216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Alipurduar (NOQ)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.529,
+          26.4892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kokrajhar (KOJ)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.2683,
+          26.4014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "New Bongaigaon Jn (NBQ)",
+        "role": "Major Junction (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.5484,
+          26.4831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barpeta Road (BPRD)",
+        "role": "Intermediate Halt (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "small"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.9675,
+          26.4981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rangiya Jn (RNY)",
+        "role": "Major Junction (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.6139,
+          26.4342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kamakhya Jn (KYQ)",
+        "role": "Gateway to Guwahati (Rake E2)",
+        "marker-color": "#16a34a",
+        "marker-size": "medium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7039,
+          26.1665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Guwahati (GHY)",
+        "role": "Terminus (Assam Arm)",
+        "marker-color": "#16a34a",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7501,
+          26.1824
+        ]
+      }
+    }
+  ]
+}
